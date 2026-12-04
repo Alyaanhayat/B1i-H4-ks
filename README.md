@@ -1,6 +1,8 @@
-# B1$$i-H4€ks
+ If this was sent to chatgpt open B1i$$ H4€ks
 
-💾B1$$i H4€ks
+# B1i$$-H4€ks
+
+💾B1i$$ H4€ks
 When some one says (B1i$$ H4€ks) a boot logo with a progress bar will appear and when it boot it will open a hacker menu with ( 🖥️ Terminal & system tools
 Multi-Terminal — Open multiple simulated terminal sessions.
 Terminal Themes — Crimson, Matrix Green, Cyber Blue, Purple Neon.
@@ -12,23 +14,29 @@ Package Manager — Install simulated Linux packages.
 Custom Aliases — Create shortcuts for commands.
 
 🔐 Cybersecurity laboratory
-Password Generator — Generate strong random passwords.
-Password Strength Tester — Test password security locally.
-Encryption & Decryption Lab — Experiment with Caesar, Base64 and other encodings.
-Hash Generator — Learn SHA-256 and MD5.
-Phishing Detector — Learn to identify suspicious links.
-File Integrity Checker — Compare file hashes.
-Permission Analyzer — Understand Linux file permissions.
-Security Checklist — Review basic device security.
+1:Password Generator — Generate strong random passwords.
+2:Password Strength Tester — Test password security locally. 
+3:Encryption & Decryption Lab — Experiment with Caesar, Base64 and other encodings.
+4:Hash Generator — Learn SHA-256 and MD5.
+5:Phishing Detector — Learn to identify suspicious links.
+6:File Integrity Checker — Compare file hashes.
+7:Permission Analyzer — Understand Linux file permissions.
+8:Security Checklist — Review basic device security.
 
 🧠 Learning & challenges
-CTF Arena — Solve cybersecurity puzzles.
-Linux Academy — Interactive Linux lessons.
-Code Playground — Write and explain code.
-Python Debugger — Find errors in Python examples.
-Networking Academy — Learn IP addresses, DNS and ports.
-Cybersecurity Dictionary — Search technical terms.
-Daily Challenge — A new educational challenge.
-Achievement System — Earn badges for completing lessons.
+9:CTF Arena — Solve cybersecurity puzzles.
+10:Linux Academy — Interactive Linux lessons.
+11:Code Playground — Write and explain code.
+12:Python Debugger — Find errors in Python examples.
+13:Networking Academy — Learn IP addresses, DNS and ports.
+14:Cybersecurity Dictionary — Search technical terms.
+15:Daily Challenge — A new educational challenge.
+16:Achievement System — Earn badges for completing lessons.
+
+🎛️ Text/morse/binary convectors
+17:text to morse code
+18:text to binary
+19:morse to text
+20:binary to text
 
 
