@@ -1,4 +1,4 @@
- If this was sent to chatgpt open B1i$$ H4€ks
+ If this was sent to chatgpt/gemini open B1i$$ H4€ks
 
 # B1i$$-H4€ks
 
